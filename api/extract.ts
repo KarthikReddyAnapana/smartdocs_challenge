@@ -1,1 +1,1 @@
-export { default } from "../backend/extract";
+export { default } from "../backend/extract.js";

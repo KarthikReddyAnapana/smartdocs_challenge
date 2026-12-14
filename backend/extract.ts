@@ -1,6 +1,6 @@
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { z } from "zod";
-import { InvoiceExtractionSchema } from "../shared/invoice";
+import { InvoiceExtractionSchema } from "../shared/invoice.js";
 
 const RequestSchema = z.object({
   text: z.string().trim().min(20).max(30_000),
